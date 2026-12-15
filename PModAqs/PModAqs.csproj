@@ -21,7 +21,6 @@
         <PackageReference Include="Serilog.Extensions.Logging" Version="10.*" />
         <PackageReference Include="Serilog.Settings.Configuration" Version="10.*" />
         <PackageReference Include="Serilog.Sinks.Console" Version="6.*" />
-        <PackageReference Include="System.Text.Json" Version="10.*" />
     </ItemGroup>
 
     <ItemGroup>

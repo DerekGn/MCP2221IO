@@ -26,7 +26,6 @@
         <PackageReference Include="HidSharp" Version="2.*" />
         <PackageReference Include="Microsoft.Extensions.Logging" Version="10.*" />
         <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.*" />
-        <PackageReference Include="System.Text.Json" Version="10.*" />
     </ItemGroup>
 
     <ItemGroup>

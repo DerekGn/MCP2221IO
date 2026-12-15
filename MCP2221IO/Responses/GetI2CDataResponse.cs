@@ -58,7 +58,7 @@ namespace MCP2221IO.Responses
             {
                 byte[] buffer = new byte[temp];
 
-                stream.Read(buffer);
+                stream.ReadExactly(buffer);
 
                 Data = new List<byte>(buffer);
             }

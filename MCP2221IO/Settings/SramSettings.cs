@@ -149,7 +149,7 @@ namespace MCP2221IO.Settings
 
             byte[] buffer = new byte[8];
 
-            stream.Read(buffer);
+            stream.ReadExactly(buffer);
 
             Password = new Password(buffer);
 

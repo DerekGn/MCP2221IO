@@ -46,7 +46,7 @@ namespace MCP2221IO.Responses
 
             stream.ReadByte();
 
-            stream.Read(buffer);
+            stream.ReadExactly(buffer);
 
             Value = Encoding.Unicode.GetString(buffer);
         }
